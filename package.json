@@ -163,7 +163,7 @@
         "jotai-devtools": "^0.10.1",
         "jsdom": "^26.1.0",
         "node-loader": "^2.1.0",
-        "npm-check-updates": "^17.1.16",
+        "npm-check-updates": "^19.3.2",
         "patch-package": "^8.0.1",
         "pgmock": "^1.0.3",
         "postinstall-postinstall": "^2.1.0",
